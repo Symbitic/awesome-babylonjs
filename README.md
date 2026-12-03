@@ -269,6 +269,7 @@ _Open source projects using Babylon.js_
 
 - [3D Creator](https://github.com/simonguest/3dcreator) - A prototype that shows how students (grades 7-12) can use block-based programming to create immersive 3D scenes. ([demo](https://simonguest.github.io/3dcreator/))
 - [3D Tetris](https://github.com/babylonjs-archive/3d-tetris) - 3D Tetris using the Babylon.js engine. ([demo](https://babylonjs-archive.github.io/3d-tetris/))
+- [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) - Runnable Babylon.js + Vite animated GLB character starter with `ImportMeshAsync`, `AnimationGroup` clip switching, auto-framed `ArcRotateCamera`, and an MIT-licensed sample model.
 - [BABYDOOM](https://github.com/Arc0re/arc0re.github.io) - Basic DOOM clone. ([demo](https://arc0re.github.io/))
 - [babylon-accessibility-example](https://github.com/Symbitic/babylon-accessibility-example) - Example of how to add accessibility to 3D models. ([demo](https://symbitic.github.io/babylon-accessibility-example/))
 - [babylon-demo](https://github.com/SvenFrankson/babylon-demo) - Babylon.js demo for academic purposes. ([demo](https://svenfrankson.github.io/BabylonDemoWeb/index.html))
